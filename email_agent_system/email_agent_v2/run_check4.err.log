@@ -1,0 +1,10 @@
+INFO:     Loading environment from 'd:\email_agent_system_code\email_agent_system\.env'
+C:\Users\dell\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\langchain_core\_api\deprecation.py:25: UserWarning: Core Pydantic V1 functionality isn't compatible with Python 3.14 or greater.
+  from pydantic.v1.fields import FieldInfo as FieldInfoV1
+INFO:     Started server process [15820]
+INFO:     Waiting for application startup.
+D:\email_agent_system_code\email_agent_system\email_agent_v2\tools\rag_store.py:40: LangChainDeprecationWarning: The class `Chroma` was deprecated in LangChain 0.2.9 and will be removed in 1.0. An updated version of the class exists in the `langchain-chroma package and should be used instead. To use it run `pip install -U `langchain-chroma` and import as `from `langchain_chroma import Chroma``.
+  self._emails = Chroma(
+INFO:tools.rag_store:RAGStore v2 initialised at d:/email_agent_system_code/email_agent_system/email_agent_v2/chroma_db
+INFO:tools.rag_store:Loaded 0 knowledge docs from d:/email_agent_system_code/email_agent_system/email_agent_v2/knowledge
+INFO:google_auth_oauthlib.flow:Please visit this URL to authorize this application: https://accounts.google.com/o/oauth2/auth?response_type=code&client_id=1026396282124-sgk67kqj4s8ops81ho864j69dh80voro.apps.googleusercontent.com&redirect_uri=http%3A%2F%2Flocalhost%3A52869%2F&scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fgmail.modify+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fgmail.labels+https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fgmail.send&state=toJ6GwVRUHNj6Yurzp58uRIFw47rll&code_challenge=KhRPijc2uLe_mE8DIlPYZj5T6nBHBqHWw4UrJzq1LoI&code_challenge_method=S256&access_type=offline

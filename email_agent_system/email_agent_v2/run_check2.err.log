@@ -1,0 +1,13 @@
+INFO:     Loading environment from 'd:\email_agent_system_code\.env'
+C:\Users\dell\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\langchain_core\_api\deprecation.py:25: UserWarning: Core Pydantic V1 functionality isn't compatible with Python 3.14 or greater.
+  from pydantic.v1.fields import FieldInfo as FieldInfoV1
+INFO:     Started server process [13324]
+INFO:     Waiting for application startup.
+D:\email_agent_system_code\email_agent_system\email_agent_v2\tools\rag_store.py:40: LangChainDeprecationWarning: The class `Chroma` was deprecated in LangChain 0.2.9 and will be removed in 1.0. An updated version of the class exists in the `langchain-chroma package and should be used instead. To use it run `pip install -U `langchain-chroma` and import as `from `langchain_chroma import Chroma``.
+  self._emails = Chroma(
+INFO:tools.rag_store:RAGStore v2 initialised at d:/email_agent_system_code/email_agent_system/email_agent_v2/chroma_db
+INFO:tools.rag_store:Loaded 0 knowledge docs from d:/email_agent_system_code/email_agent_system/email_agent_v2/knowledge
+ERROR:core.pipeline:[Pipeline] PostgresSaver init failed: '_GeneratorContextManager' object has no attribute 'setup' — falling back to MemorySaver
+WARNING:core.pipeline:[Pipeline] POSTGRES_URL not set — using MemorySaver (state lost on restart)
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)

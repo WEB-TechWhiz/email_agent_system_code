@@ -1,0 +1,4 @@
+{"event": "email_agent v2 starting up \u2026", "level": "info", "timestamp": "2026-03-22T13:22:18.290787Z"}
+{"url": "redis://localhost:6379/0", "event": "Redis connected", "level": "info", "timestamp": "2026-03-22T13:22:18.453420Z"}
+{"event": "POSTGRES_URL set \u2014 pipeline will use PostgresSaver checkpointer", "level": "info", "timestamp": "2026-03-22T13:22:18.454846Z"}
+{"count": 0, "directory": "d:/email_agent_system_code/email_agent_system/email_agent_v2/knowledge", "event": "Knowledge docs loaded", "level": "info", "timestamp": "2026-03-22T13:22:32.206932Z"}

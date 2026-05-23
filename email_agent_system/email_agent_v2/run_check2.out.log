@@ -1,0 +1,8 @@
+{"event": "email_agent v2 starting up \u2026", "level": "info", "timestamp": "2026-03-22T12:55:05.670559Z"}
+{"error": "Error 10061 connecting to localhost:6379. No connection could be made because the target machine actively refused it.", "event": "Redis connection failed \u2014 running without Redis", "level": "error", "timestamp": "2026-03-22T12:55:09.758224Z"}
+{"event": "POSTGRES_URL set \u2014 pipeline will use PostgresSaver checkpointer", "level": "info", "timestamp": "2026-03-22T12:55:09.759832Z"}
+{"count": 0, "directory": "d:/email_agent_system_code/email_agent_system/email_agent_v2/knowledge", "event": "Knowledge docs loaded", "level": "info", "timestamp": "2026-03-22T12:55:18.435216Z"}
+{"error": "[Errno 2] No such file or directory: 'd:/email_agent_system_code/email_agent_system/email_agent_v2/credentials.json'", "event": "Gmail authentication failed", "level": "error", "timestamp": "2026-03-22T12:55:18.436806Z"}
+{"event": "PUBSUB_TOPIC not set \u2014 Gmail Watch not registered; webhook will not receive emails", "level": "warning", "timestamp": "2026-03-22T12:55:19.024238Z"}
+{"event": "email_agent v2 startup complete", "level": "info", "timestamp": "2026-03-22T12:55:19.024829Z"}
+INFO:     127.0.0.1:64966 - "GET /health HTTP/1.1" 200 OK
